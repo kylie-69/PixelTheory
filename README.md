@@ -6,7 +6,7 @@
 
 A creative coding playground exploring the space where mathematics meets imagination.
 
-[**Open the live experience**](https://kylie-69.github.io/PixelTheory/) · [Explore the source](https://github.com/kylie-69/PixelTheory)
+[**Explore the repository**](https://github.com/kylie-69/PixelTheory)
 
 ![Status](https://img.shields.io/badge/status-active-9f83c8?style=flat-square)
 ![Made with](https://img.shields.io/badge/made%20with-p5.js-ed225d?style=flat-square)
@@ -33,9 +33,9 @@ PixelTheory is an ongoing collection of generative artworks. Each experiment beg
 
 ## Try it
 
-1. Open the [live experience](https://kylie-69.github.io/PixelTheory/) once GitHub Pages is enabled, or clone this repository.
-2. Open `index.html` in a browser. You can also use VS Code Live Server.
-3. Pick an experiment and interact with its canvas.
+1. Clone this repository.
+2. Open `index.html` in a modern browser, or use VS Code Live Server.
+3. Choose an experiment and interact with its canvas.
 
 ### Canvas controls
 
@@ -59,23 +59,31 @@ No build step, package installation, or API key required.
 ```bash
 git clone https://github.com/kylie-69/PixelTheory.git
 cd PixelTheory
-```
-
-Open `index.html` in your browser, or start a local server:
-
-```bash
 python -m http.server 8000
 ```
 
-Then visit `http://localhost:8000`.
+Visit `http://localhost:8000`.
+
+## Publish with GitHub Pages
+
+A GitHub Actions workflow is included at `.github/workflows/deploy.yml`.
+
+1. Open the repository's **Settings → Pages**.
+2. Under **Build and deployment**, choose **GitHub Actions** as the source.
+3. The workflow will deploy the site on the next push to `main`. You can also run it manually from the **Actions** tab.
+
+When deployment succeeds, the website will be available at:
+
+`https://kylie-69.github.io/PixelTheory/`
 
 ## Project structure
 
 ```text
 PixelTheory/
+├── .github/workflows/deploy.yml
 ├── index.html       # Main experience and layout
 ├── style.css        # Visual design and responsive styles
-├── sketch.js        # Generative art experiments
+├── sketch.js        # Four generative art experiments
 ├── favicon.svg      # Project mark
 ├── LICENSE          # MIT license
 └── README.md        # Project guide
