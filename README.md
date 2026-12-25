@@ -2,13 +2,13 @@
 
 # ✳ PIXELTHEORY
 
-### ART, BY ALGORITHM.
+### MAKE SOMETHING IMPOSSIBLE.
 
-A creative coding playground exploring the space where mathematics meets imagination.
+An interactive generative-art playground. Pick a world, change its colour story, tune its complexity, remix the seed, and export your own artwork.
 
-[**Explore the repository**](https://github.com/kylie-69/PixelTheory)
+[**Open PixelTheory**](https://kylie-69.github.io/PixelTheory/) · [**Source code**](https://github.com/kylie-69/PixelTheory)
 
-![Status](https://img.shields.io/badge/status-active-9f83c8?style=flat-square)
+![Status](https://img.shields.io/badge/status-experimental-9f83c8?style=flat-square)
 ![Made with](https://img.shields.io/badge/made%20with-p5.js-ed225d?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-c6a8ff?style=flat-square)
 
@@ -16,45 +16,34 @@ A creative coding playground exploring the space where mathematics meets imagina
 
 ---
 
-## The idea
+## The playground
 
-PixelTheory is an ongoing collection of generative artworks. Each experiment begins with a small set of rules — geometry, recursion, randomness, movement — and lets the computer discover the details.
+PixelTheory turns small mathematical rules into living visuals. It is designed as a hands-on creative studio rather than a passive gallery.
 
-**Not drawn by hand. Discovered by code.**
+| World | System | Explore |
+|---|---|---|
+| **Orbital Bloom** | Particles and gravity | A responsive constellation of moving points |
+| **Wild Geometry** | Recursion | Branching structures inspired by nature |
+| **Liquid Memory** | Flow fields | Trails that reveal invisible vector currents |
+| **Soft Signals** | Oscillation | Layered waveforms and rhythmic landscapes |
+| **Neural Bloom** | Symmetry | A generative mandala built from repeating forms |
 
-## The collection
+## Make it yours
 
-| No. | Experiment | What it explores |
-|:--:|---|---|
-| 01 | **Chromatic Orbit** | Orbital geometry, particles and interaction |
-| 02 | **Fractal Garden** | Recursive branching inspired by nature |
-| 03 | **Liquid Lines** | Flow fields and vector movement |
-| 04 | **Soft Frequencies** | Oscillation and layered waveforms |
+- **Colour stories:** Aurora, Ember, Deep Ocean, and Monochrome.
+- **Complexity control:** Tune the amount of detail in each system.
+- **Motion control:** Adjust animation speed.
+- **Remix:** Generate a new seed and a new variation.
+- **Surprise me:** Jump to a random world with random settings.
+- **Pause / resume:** Freeze a composition whenever it looks just right.
+- **Export art:** Save your creation as a PNG.
+- **Pointer interaction:** Move through the canvas to influence the visuals.
 
-## Try it
-
-1. Clone this repository.
-2. Open `index.html` in a modern browser, or use VS Code Live Server.
-3. Choose an experiment and interact with its canvas.
-
-### Canvas controls
-
-| Action | Control |
-|---|---|
-| Change the artwork | Select an experiment card |
-| Randomize the current artwork | Press `R` or click **Regenerate** |
-| Export as a PNG | Press `S` or click **Save artwork** |
-| Influence the artwork | Move or drag your pointer |
-
-## Built with
-
-- HTML5 and CSS3
-- Vanilla JavaScript
-- [p5.js](https://p5js.org/) for creative coding and canvas rendering
-
-No build step, package installation, or API key required.
+Keyboard shortcuts: `R` to remix · `S` to save.
 
 ## Run locally
+
+No build step, package installation, or API key required.
 
 ```bash
 git clone https://github.com/kylie-69/PixelTheory.git
@@ -62,38 +51,25 @@ cd PixelTheory
 python -m http.server 8000
 ```
 
-Visit `http://localhost:8000`.
+Open `http://localhost:8000` in your browser.
 
-## Publish with GitHub Pages
+## Built with
 
-A GitHub Actions workflow is included at `.github/workflows/deploy.yml`.
+- HTML5 and CSS
+- Vanilla JavaScript
+- [p5.js](https://p5js.org/) for creative coding and canvas rendering
 
-1. Open the repository's **Settings → Pages**.
-2. Under **Build and deployment**, choose **GitHub Actions** as the source.
-3. The workflow will deploy the site on the next push to `main`. You can also run it manually from the **Actions** tab.
+## Deployment
 
-When deployment succeeds, the website will be available at:
+GitHub Pages is deployed through the included GitHub Actions workflow at `.github/workflows/deploy.yml`.
 
-`https://kylie-69.github.io/PixelTheory/`
-
-## Project structure
-
-```text
-PixelTheory/
-├── .github/workflows/deploy.yml
-├── index.html       # Main experience and layout
-├── style.css        # Visual design and responsive styles
-├── sketch.js        # Four generative art experiments
-├── favicon.svg      # Project mark
-├── LICENSE          # MIT license
-└── README.md        # Project guide
-```
+Live URL: https://kylie-69.github.io/PixelTheory/
 
 ---
 
 <div align="center">
 
-*Made of logic and a little chaos.*
+*Built with code. Finished by curiosity.*
 
 **PIXELTHEORY © 2026**
 
