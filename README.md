@@ -6,7 +6,7 @@
 
 A little laboratory for generative art, creative coding, mathematical patterns, and digital experiments.
 
-[**Open the live canvas**](https://kylie-69.github.io/PixelTheory/)
+**Preview:** Open `index.html` locally (or enable GitHub Pages to publish it).
 
 </div>
 
