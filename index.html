@@ -2,29 +2,36 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090910"><meta name="description" content="PixelTheory — an interactive playground for generative art. Make strange, beautiful things with code.">
-<title>PixelTheory — Make something impossible.</title><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#080d18"><meta name="description" content="NOCTILUCA — step into a world that only exists when you imagine it. An interactive dream atlas.">
+<title>NOCTILUCA — A dream atlas</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script><link rel="stylesheet" href="style.css?v=20261225-2">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=noctiluca-01">
 </head>
 <body>
-<div class="noise"></div><header class="topbar"><a class="brand" href="#"><span class="brand-symbol">✳</span> PIXEL<span>THEORY</span></a><div class="top-center"><span class="status-dot"></span> CREATIVE SYSTEM ONLINE</div><nav><a href="#studio">THE STUDIO</a><a href="#manifesto">WHY WE MAKE</a><a class="source-link" href="https://github.com/kylie-69/PixelTheory" target="_blank" rel="noreferrer">SOURCE ↗</a></nav></header>
+<div class="grain"></div>
+<header class="topbar"><a class="brand" href="#"><span class="brand-mark">✳</span> NOCTILUCA</a><span class="top-note">AN ATLAS OF UNREAL PLACES</span><button class="sound-toggle" id="soundToggle" aria-label="Toggle ambient sound">SOUND <span>OFF</span></button></header>
 <main>
-<section class="intro"><div class="intro-copy"><p class="eyebrow"><span>INFINITE CANVAS / 001</span><span class="eyebrow-line"></span> EST. 2026</p><h1>Make something<br><em>impossible.</em></h1><p class="intro-text">A tiny universe where code becomes colour, maths becomes movement, and you get to play creator.</p><a class="jump-link" href="#studio">ENTER THE PLAYGROUND <span>↘</span></a></div><div class="intro-visual"><div class="visual-ring ring-a"></div><div class="visual-ring ring-b"></div><div class="visual-ring ring-c"></div><div class="visual-orb"></div><span class="visual-tag tag-top">FIG. 001 — EMERGENT FORM</span><span class="visual-tag tag-bottom">MOVE THROUGH THE UNKNOWN</span><span class="crosshair cross-one">+</span><span class="crosshair cross-two">+</span></div><div class="intro-index">01—05<br>GENERATIVE WORLDS</div></section>
-<section class="studio-section" id="studio"><div class="section-top"><div><p class="eyebrow">THE INTERACTIVE LAB</p><h2>Don't just look.<br><em>Make it yours.</em></h2></div><p class="section-aside">Every click creates a new possibility.<br>There are no wrong answers here.</p></div>
-<div class="studio-layout"><aside class="scene-rail"><div class="rail-heading">CHOOSE A WORLD <span>05</span></div>
-<button class="scene-choice selected" data-scene="orbit"><span class="scene-index">01</span><span><b>Orbital Bloom</b><small>PARTICLES / GRAVITY</small></span><i>↗</i></button>
-<button class="scene-choice" data-scene="fractal"><span class="scene-index">02</span><span><b>Wild Geometry</b><small>RECURSION / NATURE</small></span><i>↗</i></button>
-<button class="scene-choice" data-scene="flow"><span class="scene-index">03</span><span><b>Liquid Memory</b><small>FLOW / MOVEMENT</small></span><i>↗</i></button>
-<button class="scene-choice" data-scene="wave"><span class="scene-index">04</span><span><b>Soft Signals</b><small>WAVES / FREQUENCY</small></span><i>↗</i></button>
-<button class="scene-choice" data-scene="bloom"><span class="scene-index">05</span><span><b>Neural Bloom</b><small>GROWTH / SYMMETRY</small></span><i>↗</i></button>
-<div class="rail-foot"><span class="mini-pulse"></span> 5 WORLDS · INFINITE VARIATIONS</div></aside>
-<div class="workbench"><div class="canvas-header"><div><span class="live-dot"></span> LIVE GENERATIVE CANVAS</div><div class="canvas-meta"><span id="scene-label">WORLD 01 / ORBITAL BLOOM</span><span class="seed-label">SEED <b id="seed-value">000073</b></span></div></div>
-<div class="canvas-wrap" id="canvas-wrap"><div class="canvas-loading">PREPARING YOUR UNIVERSE...</div></div>
-<div class="canvas-caption"><div><p class="caption-kicker" id="caption-kicker">01 — PARTICLE STUDY</p><h3 id="scene-title">Orbital Bloom</h3><p id="scene-description">A constellation that responds to your presence.</p></div><div class="canvas-buttons"><button class="icon-button" id="pause" title="Pause animation" aria-label="Pause animation">Ⅱ</button><button class="text-button" id="remix">⟳ <span>REMIX</span></button><button class="save-button" id="save">↓ <span>EXPORT ART</span></button></div></div>
-<div class="control-deck"><div class="control-group palette-group"><label for="palette">COLOUR STORY</label><select id="palette"><option value="aurora">01 / AURORA</option><option value="ember">02 / EMBER</option><option value="ocean">03 / DEEP OCEAN</option><option value="mono">04 / MONOCHROME</option></select></div><div class="control-group range-group"><label for="density">COMPLEXITY <output id="density-value">65%</output></label><input id="density" type="range" min="20" max="100" value="65"></div><div class="control-group range-group"><label for="motion">MOTION <output id="motion-value">60%</output></label><input id="motion" type="range" min="0" max="100" value="60"></div><button class="surprise-button" id="surprise">✳ SURPRISE ME</button></div></div></div>
-<p class="studio-tip">✦ TIP: MOVE YOUR POINTER THROUGH THE ARTWORK · PRESS <kbd>R</kbd> TO REMIX · <kbd>S</kbd> TO SAVE</p></section>
-<section class="manifesto" id="manifesto"><div class="manifesto-symbol">✳</div><div class="manifesto-main"><p class="eyebrow">THE PIXELTHEORY MANIFESTO</p><h2>Rules make the art.<br><em>Curiosity makes the rules.</em></h2><p>PixelTheory is a playground for creative coding — a place to explore how simple systems can create wildly complex beauty. No templates. No two identical outcomes. Just experimentation, one little universe at a time.</p></div><div class="manifesto-side"><div><b>05</b><span>ART SYSTEMS</span></div><div><b>∞</b><span>WAYS TO PLAY</span></div><div><b>YOU</b><span>THE CREATOR</span></div></div></section>
-</main><footer><a class="brand" href="#"><span class="brand-symbol">✳</span> PIXEL<span>THEORY</span></a><span>BUILT WITH CODE. FINISHED BY CURIOSITY.</span><a href="https://github.com/kylie-69/PixelTheory" target="_blank" rel="noreferrer">EXPLORE THE SOURCE ↗</a></footer>
-<script src="sketch.js"></script></body></html>
+<section class="hero">
+ <div class="hero-copy"><p class="eyebrow"><span class="live-dot"></span> FIELD NOTES FROM THE UNCONSCIOUS&nbsp; / &nbsp;001</p><h1>Somewhere<br>between <em>real</em><br>and <span class="outline">remembered.</span></h1><p class="intro">A little place to get lost. Choose a feeling, open a portal, and watch a world that has never existed take shape.</p><a class="enter-link" href="#atlas">EXPLORE THE ATLAS <span>↘</span></a><div class="hero-foot"><span>NO MAPS. NO RULES.</span><span>JUST WONDER.</span></div></div>
+ <div class="hero-art" id="heroArt"><canvas id="dreamCanvas" aria-label="Animated dreamlike floating island landscape"></canvas><div class="art-label label-top">FIG. 001 — THE QUIET BETWEEN</div><div class="art-label label-bottom">MOVE YOUR CURSOR THROUGH THE DREAM <span>✳</span></div><div class="coordinate">34° 08' N<br>∞° 00' E</div><div class="orbit-word">SLEEP / WAKE / REPEAT</div></div>
+ <div class="vertical-note">SCROLL TO WANDER&nbsp; ↓</div>
+</section>
+<section class="atlas" id="atlas">
+ <div class="section-head"><div><p class="eyebrow">01 / THE DREAM ATLAS</p><h2>Where do you<br>want to <em>wake up?</em></h2></div><p class="section-desc">Every world is made in real time. Pick a door. Stay as long as you like.</p></div>
+ <div class="world-grid">
+  <button class="world-card active" data-world="lullaby"><span class="card-index">01 — SOFT</span><span class="world-symbol symbol-lullaby">☾</span><span class="world-name">The Lullaby Sea</span><span class="world-desc">A quiet ocean under two moons.</span><span class="card-arrow">↗</span></button>
+  <button class="world-card" data-world="electric"><span class="card-index">02 — ALIVE</span><span class="world-symbol symbol-electric">✳</span><span class="world-name">Electric Eden</span><span class="world-desc">A garden that grows in frequencies.</span><span class="card-arrow">↗</span></button>
+  <button class="world-card" data-world="velvet"><span class="card-index">03 — UNKNOWN</span><span class="world-symbol symbol-velvet">◌</span><span class="world-name">Velvet Orbit</span><span class="world-desc">Drift through a slow-motion cosmos.</span><span class="card-arrow">↗</span></button>
+  <button class="world-card" data-world="solstice"><span class="card-index">04 — WARM</span><span class="world-symbol symbol-solstice">✺</span><span class="world-name">Last Solstice</span><span class="world-desc">A sunlit place at the end of time.</span><span class="card-arrow">↗</span></button>
+ </div>
+</section>
+<section class="portal" id="portal">
+ <div class="portal-heading"><p class="eyebrow">02 / YOUR PERSONAL UNIVERSE</p><span class="mono">LIVE GENERATION&nbsp; ●</span></div>
+ <div class="portal-layout"><div class="portal-copy"><h2 id="worldTitle">The Lullaby Sea</h2><p id="worldText">The tide is made of memories here. Nothing is in a hurry. Let the little lights find you.</p><div class="mood-label">TUNE THE ATMOSPHERE</div><div class="mood-row"><button class="mood active" data-mood="calm">CALM</button><button class="mood" data-mood="wonder">WONDER</button><button class="mood" data-mood="chaos">CHAOS</button></div><button class="remix" id="remix">↻ &nbsp; REMIX THIS WORLD</button><p class="hint">TIP: TAP OR CLICK INSIDE THE WORLD TO PLANT A STAR.</p></div><div class="portal-window"><canvas id="portalCanvas"></canvas><div class="window-top"><span id="portalName">THE LULLABY SEA</span><span>LIVE / <b id="particleCount">000</b> PARTICLES</span></div><div class="window-bottom"><span>YOUR WORLD, YOUR RULES</span><button id="fullscreen">⛶ EXPAND</button></div></div></div>
+</section>
+<section class="manifesto"><div class="manifesto-mark">✳</div><p class="eyebrow">A SMALL REMINDER</p><h2>You don't have to<br> <em>make sense</em> here.</h2><p>Some things are better felt than explained.<br>Take a breath. Take a little wonder with you.</p><a href="#atlas">BACK TO THE ATLAS ↑</a></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">✳</span> NOCTILUCA</a><span>MADE OF CODE, CURIOSITY & A LITTLE DAYDREAMING.</span><span>© 2026 — STAY A LITTLE STRANGE.</span></footer>
+<script src="sketch.js?v=noctiluca-01"></script>
+</body></html>
