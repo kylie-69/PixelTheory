@@ -1,0 +1,21 @@
+:root{color-scheme:dark;--bg:#111018;--panel:#191722;--ink:#f1edf5;--muted:#928b9d;--line:#302b3a;--accent:#c5a4ff}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#282039 0%,var(--bg) 48%);color:var(--ink);font-family:Manrope, sans-serif;min-height:100vh}
+.shell{width:min(1120px,calc(100% - 48px));margin:auto}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.brand{color:var(--ink);text-decoration:none;font-size:13px;font-weight:800;letter-spacing:.16em}.brand-mark{color:var(--accent);font-size:21px;vertical-align:-2px;margin-right:9px}
+.edition,.eyebrow,.frame-meta,.frame-bottom,footer{font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.12em;color:var(--muted)}
+.edition i{display:inline-block;width:6px;height:6px;background:#a8e6bd;border-radius:50%;margin-left:8px}
+.intro{text-align:center;padding:76px 0 42px}
+.eyebrow{color:var(--accent);margin:0 0 20px}
+h1{font-size:clamp(48px,8vw,88px);line-height:.98;letter-spacing:-.075em;margin:0;font-weight:700}
+h1 em{font-family:Georgia,serif;font-weight:400;color:#c7aaff;letter-spacing:-.065em}
+.description{color:#aaa3b2;font-size:14px;line-height:1.9;margin:24px 0 0}
+.art-frame{border:1px solid #393244;background:#17151f;padding:14px;box-shadow:0 30px 100px #0005;border-radius:5px}
+.frame-meta,.frame-bottom{display:flex;justify-content:space-between;padding:5px 4px 13px}
+.frame-meta span:first-child{color:#e8dfff}
+#canvas-wrap{width:100%;height:min(62vw,590px);min-height:330px;overflow:hidden;background:#111018}
+#canvas-wrap canvas{display:block;width:100%!important;height:100%!important}
+.frame-bottom{padding:13px 4px 4px;font-size:9px}
+footer{display:flex;justify-content:space-between;padding:25px 2px 34px;font-size:9px}
+@media(max-width:600px){.shell{width:calc(100% - 24px)}.topbar{height:62px}.edition{font-size:8px}.intro{padding:58px 0 32px}.description{font-size:12px}#canvas-wrap{height:115vw;min-height:320px}.frame-meta,.frame-bottom{font-size:8px;letter-spacing:.06em}footer{gap:10px;flex-wrap:wrap;font-size:8px}}
