@@ -1,23 +1,19 @@
-# NOCTILUCA — An Atlas of Unreal Places
+# Internet 1999
 
-A tiny interactive dream atlas. Pick a world, tune its atmosphere, and plant little stars in a place that only exists while you explore it.
+An alternate internet from a universe that never existed. A nostalgic desktop experience filled with strange little websites, fake files, a guestbook, a drawing app and secrets hidden in the dial-up noise.
 
-**Live experience:** https://kylie-69.github.io/PixelTheory/
+**Open the experience:** https://kylie-69.github.io/PixelTheory/
 
-## The experience
-- Four generative worlds: The Lullaby Sea, Electric Eden, Velvet Orbit, and Last Solstice.
-- Three atmosphere modes: Calm, Wonder, and Chaos.
-- Live canvas scenes with animated stars, drifting particles, glowing horizons, and cursor response.
-- Click or tap inside a world to plant a star.
-- Remix to reshape the scene.
-- Optional ambient drone and fullscreen portal.
-- Responsive layout, no frameworks or build step.
+## Explore
+- A retro desktop with draggable windows, Start menu and taskbar.
+- Fake Internet Explorer with a tiny collection of strange GeoCities-style pages.
+- My Computer, Outlook Express, Guestbook, Paint and Recycle Bin.
+- Draw your own tiny masterpiece in the in-browser Paint app.
+- Sign the guestbook (entries stay for the current session).
+- Find the hidden Underweb page and discover its password.
+- A pretend 56K modem connection and little nostalgic surprises.
 
 ## Run locally
-Open `index.html` in a browser. The Google Fonts connection is optional; system fallbacks are included.
+Open `index.html` in any modern browser. No build tools or dependencies required.
 
-## Built with
-HTML, CSS, JavaScript Canvas API, and a little imagination.
-
----
-Made of code, curiosity, and a little daydreaming.
+Built with HTML, CSS and vanilla JavaScript. Best enjoyed with curiosity and absolutely no expectation of fast loading.
