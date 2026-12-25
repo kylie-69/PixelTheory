@@ -6,7 +6,7 @@
 
 *A lost corner of the World Wide Web — from a universe that never existed.*
 
-[**ENTER THE INTERNET ↗**](https://kylie-69.github.io/PixelTheory/)
+[**ENTER THE INTERNET ↗**](https://kylie-69.github.io/internet-1999/)
 
 ![Status](https://img.shields.io/badge/status-explorable-7fbf9f?style=flat-square)
 ![Made with](https://img.shields.io/badge/made%20with-HTML%20%2F%20CSS%20%2F%20JavaScript-8b6b9a?style=flat-square)
@@ -62,8 +62,8 @@ No frameworks, package installation or build step required.
 3. That's it. You're online (well, sort of).
 
 ```bash
-git clone https://github.com/kylie-69/PixelTheory.git
-cd PixelTheory
+git clone https://github.com/kylie-69/internet-1999.git
+cd internet-1999
 ```
 
 Then open `index.html`.
