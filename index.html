@@ -1,58 +1,30 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0d0c12">
-  <meta name="description" content="PixelTheory is a creative coding playground exploring generative art, algorithms and visual experiments.">
-  <title>PixelTheory — Art, by algorithm.</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090910"><meta name="description" content="PixelTheory — an interactive playground for generative art. Make strange, beautiful things with code.">
+<title>PixelTheory — Make something impossible.</title><link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script><link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="grain"></div>
-  <main class="shell">
-    <header class="topbar">
-      <a class="brand" href="#" aria-label="PixelTheory home"><span class="brand-mark">✳</span> PIXELTHEORY</a>
-      <nav class="nav"><a href="#experiments">Experiments</a><a href="#about">About</a><a class="github-link" href="https://github.com/kylie-69/PixelTheory" target="_blank" rel="noreferrer">GitHub ↗</a></nav>
-      <span class="edition">INDEPENDENT CREATIVE LAB <i></i></span>
-    </header>
-
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> A CREATIVE CODING PLAYGROUND</p>
-        <h1>Art, by<br><em>algorithm.</em></h1>
-        <p class="description">A playground for patterns, particles and happy accidents. Explore the space where mathematics meets imagination.</p>
-        <a class="explore-link" href="#experiments">EXPLORE THE EXPERIMENTS <span>↓</span></a>
-      </div>
-      <div class="hero-art" aria-hidden="true"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><div class="hero-orbit orbit-three"></div><div class="hero-core"></div><span class="hero-coordinate">28° 36' N<br>77° 12' E</span><span class="hero-index">FIG. 001 — INFINITE VARIATIONS</span></div>
-      <div class="hero-side-note">CODE / FORM / FEELING</div>
-    </section>
-
-    <section class="work-section" id="experiments">
-      <div class="section-heading"><div><p class="eyebrow">THE PLAYGROUND / 001—004</p><h2>Pick a universe.</h2></div><p class="section-note">Four little systems.<br>Endless possible outcomes.</p></div>
-      <div class="studio">
-        <div class="studio-top"><div class="live-label"><span></span> LIVE CANVAS</div><div class="studio-hint">INTERACTIVE STUDY <b id="study-number">01</b> / 04</div></div>
-        <div class="canvas-stage" id="canvas-wrap"></div>
-        <div class="studio-bottom"><div><p class="work-kicker" id="work-kicker">STUDY 01 / ORBITAL GEOMETRY</p><h3 id="work-title">Chromatic Orbit</h3><p id="work-description">Particles trace a quiet dance around an invisible centre.</p></div><div class="canvas-actions"><button class="button button-quiet" id="regenerate" type="button">↻ <span>Regenerate</span></button><button class="button button-primary" id="save" type="button">↓ <span>Save artwork</span></button></div></div>
-      </div>
-      <div class="experiment-grid" role="tablist" aria-label="Choose an art experiment">
-        <button class="experiment-card active" data-scene="orbit" role="tab" aria-selected="true"><span class="card-number">01 / GEOMETRY</span><span class="card-title">Chromatic Orbit</span><span class="card-arrow">↗</span><span class="card-subtitle">Order in motion</span></button>
-        <button class="experiment-card" data-scene="fractal" role="tab" aria-selected="false"><span class="card-number">02 / RECURSION</span><span class="card-title">Fractal Garden</span><span class="card-arrow">↗</span><span class="card-subtitle">Nature, repeated</span></button>
-        <button class="experiment-card" data-scene="flow" role="tab" aria-selected="false"><span class="card-number">03 / FLOW FIELDS</span><span class="card-title">Liquid Lines</span><span class="card-arrow">↗</span><span class="card-subtitle">A map of movement</span></button>
-        <button class="experiment-card" data-scene="wave" role="tab" aria-selected="false"><span class="card-number">04 / OSCILLATION</span><span class="card-title">Soft Frequencies</span><span class="card-arrow">↗</span><span class="card-subtitle">The shape of sound</span></button>
-      </div>
-      <p class="keyboard-note">TIP: MOVE YOUR POINTER THROUGH THE CANVAS · PRESS <kbd>R</kbd> TO RANDOMIZE · <kbd>S</kbd> TO EXPORT PNG</p>
-    </section>
-
-    <section class="about-section" id="about"><div class="about-mark">✳</div><div><p class="eyebrow">A NOTE FROM THE LAB</p><h2>Not drawn by hand.<br><em>Discovered by code.</em></h2><p class="about-copy">PixelTheory is an ongoing collection of visual experiments built with code. Each artwork begins with a few rules, a little randomness, and room for surprise. No two generations need to be identical.</p></div><div class="about-stats"><div><strong>04</strong><span>EXPERIMENTS</span></div><div><strong>∞</strong><span>POSSIBILITIES</span></div><div><strong>01</strong><span>CURIOUS MIND</span></div></div></section>
-
-    <footer><a class="brand footer-brand" href="#"><span class="brand-mark">✳</span> PIXELTHEORY</a><span>MADE OF LOGIC & A LITTLE CHAOS.</span><a href="https://github.com/kylie-69/PixelTheory" target="_blank" rel="noreferrer">VIEW SOURCE ↗</a></footer>
-  </main>
-  <script src="sketch.js"></script>
-</body>
-</html>
+<div class="noise"></div><header class="topbar"><a class="brand" href="#"><span class="brand-symbol">✳</span> PIXEL<span>THEORY</span></a><div class="top-center"><span class="status-dot"></span> CREATIVE SYSTEM ONLINE</div><nav><a href="#studio">THE STUDIO</a><a href="#manifesto">WHY WE MAKE</a><a class="source-link" href="https://github.com/kylie-69/PixelTheory" target="_blank" rel="noreferrer">SOURCE ↗</a></nav></header>
+<main>
+<section class="intro"><div class="intro-copy"><p class="eyebrow"><span>INFINITE CANVAS / 001</span><span class="eyebrow-line"></span> EST. 2026</p><h1>Make something<br><em>impossible.</em></h1><p class="intro-text">A tiny universe where code becomes colour, maths becomes movement, and you get to play creator.</p><a class="jump-link" href="#studio">ENTER THE PLAYGROUND <span>↘</span></a></div><div class="intro-visual"><div class="visual-ring ring-a"></div><div class="visual-ring ring-b"></div><div class="visual-ring ring-c"></div><div class="visual-orb"></div><span class="visual-tag tag-top">FIG. 001 — EMERGENT FORM</span><span class="visual-tag tag-bottom">MOVE THROUGH THE UNKNOWN</span><span class="crosshair cross-one">+</span><span class="crosshair cross-two">+</span></div><div class="intro-index">01—05<br>GENERATIVE WORLDS</div></section>
+<section class="studio-section" id="studio"><div class="section-top"><div><p class="eyebrow">THE INTERACTIVE LAB</p><h2>Don't just look.<br><em>Make it yours.</em></h2></div><p class="section-aside">Every click creates a new possibility.<br>There are no wrong answers here.</p></div>
+<div class="studio-layout"><aside class="scene-rail"><div class="rail-heading">CHOOSE A WORLD <span>05</span></div>
+<button class="scene-choice selected" data-scene="orbit"><span class="scene-index">01</span><span><b>Orbital Bloom</b><small>PARTICLES / GRAVITY</small></span><i>↗</i></button>
+<button class="scene-choice" data-scene="fractal"><span class="scene-index">02</span><span><b>Wild Geometry</b><small>RECURSION / NATURE</small></span><i>↗</i></button>
+<button class="scene-choice" data-scene="flow"><span class="scene-index">03</span><span><b>Liquid Memory</b><small>FLOW / MOVEMENT</small></span><i>↗</i></button>
+<button class="scene-choice" data-scene="wave"><span class="scene-index">04</span><span><b>Soft Signals</b><small>WAVES / FREQUENCY</small></span><i>↗</i></button>
+<button class="scene-choice" data-scene="bloom"><span class="scene-index">05</span><span><b>Neural Bloom</b><small>GROWTH / SYMMETRY</small></span><i>↗</i></button>
+<div class="rail-foot"><span class="mini-pulse"></span> 5 WORLDS · INFINITE VARIATIONS</div></aside>
+<div class="workbench"><div class="canvas-header"><div><span class="live-dot"></span> LIVE GENERATIVE CANVAS</div><div class="canvas-meta"><span id="scene-label">WORLD 01 / ORBITAL BLOOM</span><span class="seed-label">SEED <b id="seed-value">000073</b></span></div></div>
+<div class="canvas-wrap" id="canvas-wrap"><div class="canvas-loading">PREPARING YOUR UNIVERSE...</div></div>
+<div class="canvas-caption"><div><p class="caption-kicker" id="caption-kicker">01 — PARTICLE STUDY</p><h3 id="scene-title">Orbital Bloom</h3><p id="scene-description">A constellation that responds to your presence.</p></div><div class="canvas-buttons"><button class="icon-button" id="pause" title="Pause animation" aria-label="Pause animation">Ⅱ</button><button class="text-button" id="remix">⟳ <span>REMIX</span></button><button class="save-button" id="save">↓ <span>EXPORT ART</span></button></div></div>
+<div class="control-deck"><div class="control-group palette-group"><label for="palette">COLOUR STORY</label><select id="palette"><option value="aurora">01 / AURORA</option><option value="ember">02 / EMBER</option><option value="ocean">03 / DEEP OCEAN</option><option value="mono">04 / MONOCHROME</option></select></div><div class="control-group range-group"><label for="density">COMPLEXITY <output id="density-value">65%</output></label><input id="density" type="range" min="20" max="100" value="65"></div><div class="control-group range-group"><label for="motion">MOTION <output id="motion-value">60%</output></label><input id="motion" type="range" min="0" max="100" value="60"></div><button class="surprise-button" id="surprise">✳ SURPRISE ME</button></div></div></div>
+<p class="studio-tip">✦ TIP: MOVE YOUR POINTER THROUGH THE ARTWORK · PRESS <kbd>R</kbd> TO REMIX · <kbd>S</kbd> TO SAVE</p></section>
+<section class="manifesto" id="manifesto"><div class="manifesto-symbol">✳</div><div class="manifesto-main"><p class="eyebrow">THE PIXELTHEORY MANIFESTO</p><h2>Rules make the art.<br><em>Curiosity makes the rules.</em></h2><p>PixelTheory is a playground for creative coding — a place to explore how simple systems can create wildly complex beauty. No templates. No two identical outcomes. Just experimentation, one little universe at a time.</p></div><div class="manifesto-side"><div><b>05</b><span>ART SYSTEMS</span></div><div><b>∞</b><span>WAYS TO PLAY</span></div><div><b>YOU</b><span>THE CREATOR</span></div></div></section>
+</main><footer><a class="brand" href="#"><span class="brand-symbol">✳</span> PIXEL<span>THEORY</span></a><span>BUILT WITH CODE. FINISHED BY CURIOSITY.</span><a href="https://github.com/kylie-69/PixelTheory" target="_blank" rel="noreferrer">EXPLORE THE SOURCE ↗</a></footer>
+<script src="sketch.js"></script></body></html>
