@@ -13,6 +13,11 @@ An alternate internet from a universe that never existed. A nostalgic desktop ex
 - Find the hidden Underweb page and discover its password.
 - A pretend 56K modem connection and little nostalgic surprises.
 
+- Mystery Archive with three collectible memory fragments and a hidden ending.
+- Extra fictional pages: diary, museum, number station and webring.
+- Retro mini-games: Memory Match and a 10-second click challenge.
+- Optional CRT scanlines and a locally generated dial-up sound effect.
+
 ## Run locally
 Open `index.html` in any modern browser. No build tools or dependencies required.
 
