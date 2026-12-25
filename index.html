@@ -1,37 +1,20 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080d18"><meta name="description" content="NOCTILUCA — step into a world that only exists when you imagine it. An interactive dream atlas.">
-<title>NOCTILUCA — A dream atlas</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=noctiluca-01">
-</head>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#087e9b"><title>Internet 1999 — Welcome back, stranger.</title><meta name="description" content="A tiny alternate internet from 1999. Explore strange websites, old files and secrets hidden in the dial-up noise."><link rel="stylesheet" href="style.css?v=1999"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=VT323&family=Tahoma&display=swap" rel="stylesheet"></head>
 <body>
-<div class="grain"></div>
-<header class="topbar"><a class="brand" href="#"><span class="brand-mark">✳</span> NOCTILUCA</a><span class="top-note">AN ATLAS OF UNREAL PLACES</span><button class="sound-toggle" id="soundToggle" aria-label="Toggle ambient sound">SOUND <span>OFF</span></button></header>
-<main>
-<section class="hero">
- <div class="hero-copy"><p class="eyebrow"><span class="live-dot"></span> FIELD NOTES FROM THE UNCONSCIOUS&nbsp; / &nbsp;001</p><h1>Somewhere<br>between <em>real</em><br>and <span class="outline">remembered.</span></h1><p class="intro">A little place to get lost. Choose a feeling, open a portal, and watch a world that has never existed take shape.</p><a class="enter-link" href="#atlas">EXPLORE THE ATLAS <span>↘</span></a><div class="hero-foot"><span>NO MAPS. NO RULES.</span><span>JUST WONDER.</span></div></div>
- <div class="hero-art" id="heroArt"><canvas id="dreamCanvas" aria-label="Animated dreamlike floating island landscape"></canvas><div class="art-label label-top">FIG. 001 — THE QUIET BETWEEN</div><div class="art-label label-bottom">MOVE YOUR CURSOR THROUGH THE DREAM <span>✳</span></div><div class="coordinate">34° 08' N<br>∞° 00' E</div><div class="orbit-word">SLEEP / WAKE / REPEAT</div></div>
- <div class="vertical-note">SCROLL TO WANDER&nbsp; ↓</div>
-</section>
-<section class="atlas" id="atlas">
- <div class="section-head"><div><p class="eyebrow">01 / THE DREAM ATLAS</p><h2>Where do you<br>want to <em>wake up?</em></h2></div><p class="section-desc">Every world is made in real time. Pick a door. Stay as long as you like.</p></div>
- <div class="world-grid">
-  <button class="world-card active" data-world="lullaby"><span class="card-index">01 — SOFT</span><span class="world-symbol symbol-lullaby">☾</span><span class="world-name">The Lullaby Sea</span><span class="world-desc">A quiet ocean under two moons.</span><span class="card-arrow">↗</span></button>
-  <button class="world-card" data-world="electric"><span class="card-index">02 — ALIVE</span><span class="world-symbol symbol-electric">✳</span><span class="world-name">Electric Eden</span><span class="world-desc">A garden that grows in frequencies.</span><span class="card-arrow">↗</span></button>
-  <button class="world-card" data-world="velvet"><span class="card-index">03 — UNKNOWN</span><span class="world-symbol symbol-velvet">◌</span><span class="world-name">Velvet Orbit</span><span class="world-desc">Drift through a slow-motion cosmos.</span><span class="card-arrow">↗</span></button>
-  <button class="world-card" data-world="solstice"><span class="card-index">04 — WARM</span><span class="world-symbol symbol-solstice">✺</span><span class="world-name">Last Solstice</span><span class="world-desc">A sunlit place at the end of time.</span><span class="card-arrow">↗</span></button>
- </div>
-</section>
-<section class="portal" id="portal">
- <div class="portal-heading"><p class="eyebrow">02 / YOUR PERSONAL UNIVERSE</p><span class="mono">LIVE GENERATION&nbsp; ●</span></div>
- <div class="portal-layout"><div class="portal-copy"><h2 id="worldTitle">The Lullaby Sea</h2><p id="worldText">The tide is made of memories here. Nothing is in a hurry. Let the little lights find you.</p><div class="mood-label">TUNE THE ATMOSPHERE</div><div class="mood-row"><button class="mood active" data-mood="calm">CALM</button><button class="mood" data-mood="wonder">WONDER</button><button class="mood" data-mood="chaos">CHAOS</button></div><button class="remix" id="remix">↻ &nbsp; REMIX THIS WORLD</button><p class="hint">TIP: TAP OR CLICK INSIDE THE WORLD TO PLANT A STAR.</p></div><div class="portal-window"><canvas id="portalCanvas"></canvas><div class="window-top"><span id="portalName">THE LULLABY SEA</span><span>LIVE / <b id="particleCount">000</b> PARTICLES</span></div><div class="window-bottom"><span>YOUR WORLD, YOUR RULES</span><button id="fullscreen">⛶ EXPAND</button></div></div></div>
-</section>
-<section class="manifesto"><div class="manifesto-mark">✳</div><p class="eyebrow">A SMALL REMINDER</p><h2>You don't have to<br> <em>make sense</em> here.</h2><p>Some things are better felt than explained.<br>Take a breath. Take a little wonder with you.</p><a href="#atlas">BACK TO THE ATLAS ↑</a></section>
-</main>
-<footer><a class="brand" href="#"><span class="brand-mark">✳</span> NOCTILUCA</a><span>MADE OF CODE, CURIOSITY & A LITTLE DAYDREAMING.</span><span>© 2026 — STAY A LITTLE STRANGE.</span></footer>
-<script src="sketch.js?v=noctiluca-01"></script>
-</body></html>
+<div class="desktop" id="desktop">
+<div class="desktop-icons">
+<button class="icon" data-open="computer"><span class="icon-img">🖥️</span><span>My Computer</span></button>
+<button class="icon" data-open="browser"><span class="icon-img">🌐</span><span>Internet Explorer</span></button>
+<button class="icon" data-open="mail"><span class="icon-img">✉️</span><span>Outlook Express</span></button>
+<button class="icon" data-open="guestbook"><span class="icon-img">📖</span><span>Guestbook</span></button>
+<button class="icon" data-open="paint"><span class="icon-img">🎨</span><span>Paint</span></button>
+<button class="icon" data-open="recycle"><span class="icon-img">🗑️</span><span>Recycle Bin</span></button>
+</div>
+<div class="desktop-center"><div class="welcome-tag">YOU'VE GOT MAIL? &nbsp; NOT YET.</div><h1>the internet<br><i>used to be weird.</i></h1><p>WELCOME TO THE WORLD WIDE WAIT.</p><button class="start-here" data-open="browser">[ CONNECT TO THE INTERNET ]</button><div class="dialup"><span class="dial-dot"></span> <span id="connection">MODEM DISCONNECTED</span></div></div>
+<div class="desktop-stamp">BEST VIEWED AT 800 × 600<br>MADE WITH ✦ AND BAD DECISIONS</div>
+<div class="taskbar"><button class="start-button" id="startButton"><span>🪟</span> Start</button><div class="task-divider"></div><div class="task-status" id="taskStatus">Ready</div><div class="tray"><span>🔊</span><span id="clock">12:00 AM</span></div></div>
+<div class="start-menu hidden" id="startMenu"><div class="start-side">INTERNET<br><b>1999</b></div><div class="start-items"><button data-open="browser">🌐 &nbsp; Internet Explorer</button><button data-open="computer">🖥️ &nbsp; My Computer</button><button data-open="mail">✉️ &nbsp; Outlook Express</button><button data-open="guestbook">📖 &nbsp; Guestbook</button><hr><button id="shutdown">⏻ &nbsp; Shut Down...</button></div></div>
+<div class="window hidden" id="window"><div class="titlebar" id="titlebar"><span id="windowTitle">Internet Explorer</span><div class="window-controls"><button id="minimize">_</button><button id="maximize">□</button><button id="close">×</button></div></div><div class="window-content" id="windowContent"></div><div class="window-foot"><span id="windowStatus">DONE</span><span>✦ INTERNET 1999</span></div></div>
+<div class="toast hidden" id="toast"></div>
+</div>
+<script src="sketch.js?v=1999"></script></body></html>
